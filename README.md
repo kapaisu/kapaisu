@@ -8,7 +8,7 @@ WM          Hyprland
 Field       Cybersecurity
 Experience  10 years
 Focus       Reverse Engineering
-Languages   C++, Python, Java, Lua
+Languages   C++, Python, Java, Lua, Html, CSS, Js, Typescript, Ruby, Rust
 ```
 
 <br clear="left"/>
