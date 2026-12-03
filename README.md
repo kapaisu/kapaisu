@@ -1,16 +1,26 @@
-## Hi there 👋
+<img align="left" src="./1e6f0ea609fb19f1d8d9f3ec7fee3e98.jpg" width="190"/>
 
-<!--
-**kapaisu/kapaisu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### slice@arch
 
-Here are some ideas to get you started:
+```text
+OS          Arch Linux
+WM          Hyprland
+Field       Cybersecurity
+Experience  10 years
+Focus       Reverse Engineering
+Languages   C++, Python, Java, Lua
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br clear="left"/>
+
+---
+
+### Main Projects
+
+[UwUClient](https://github.com/kapaisu/UwUClient)  
+[Justice Client](https://github.com/kapaisu/justiceclient)  
+[Agility](https://github.com/kapaisu/agility)
+
+---
+
+<img src="https://skillicons.dev/icons?i=cpp,python,java,lua,rust,js,arch,git&theme=dark"/>
