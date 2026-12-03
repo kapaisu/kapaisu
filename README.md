@@ -9,6 +9,7 @@ OS          Arch Linux
 WM          Hyprland
 Experience  10 years
 Field       Cybersecurity
+AI Usage:   Minimal 90% of projects are fully handwritten.
 ```
 
 <img src="https://skillicons.dev/icons?i=cpp,c,python,java,lua,rust,arch&theme=dark" height="35"/>
