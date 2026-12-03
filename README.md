@@ -9,7 +9,7 @@
 <table>
 <tr>
 <td width="260" valign="top">
-<img src="./1e6f0ea609fb19f1d8d9f3ec7fee3e98.jpg" width="220" alt="slice cat"/>
+<img src="./cat.jpg" width="220" alt="slice cat"/>
 </td>
 <td valign="top">
 
