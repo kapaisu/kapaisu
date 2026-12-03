@@ -90,9 +90,9 @@ focus    performance
 ```
 
 ```text
-cold systems
+aura farm
 clean code
-sharp tools
+big pp
 ```
 
 <div align="center">
