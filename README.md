@@ -14,7 +14,7 @@
 <td valign="top">
 
 ```text
-┌─[ slice@glacier ]
+┌─[ slice@arch ]
 │
 │  OS          Arch Linux
 │  WM          Hyprland
