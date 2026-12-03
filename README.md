@@ -2,7 +2,7 @@
 
 # `slice`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=700&color=BFE9FF&center=true&vCenter=true&width=700&lines=glacier+node+online;reverse+engineering;security+research;software+development;arch+linux+%2B+hyprland" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=700&color=BFE9FF&center=true&vCenter=true&width=700&lines=Cybersecurity+Specialist;Reverse+Engineering;Security+Research;Software+Development;Arch+Linux+%2B+Hyprland"/>
 
 </div>
 
@@ -42,7 +42,7 @@
 ##
 
 ```text
-[slice@glacier ~]$ ls projects
+[slice@arch ~]$ ls projects
 ```
 
 <table>
@@ -86,7 +86,7 @@ focus    performance
 ##
 
 ```text
-[slice@glacier ~]$ cat /etc/motd
+[slice@arch ~]$ cat /etc/motd
 ```
 
 ```text
