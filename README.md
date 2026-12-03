@@ -23,7 +23,7 @@
 │  Stack       C++  Python  Java  Lua
 │  Status      Active
 │
-└─[ iced and loaded ]
+└─[ my wrist is lwk icy heh ]
 ```
 
 <p align="left">
